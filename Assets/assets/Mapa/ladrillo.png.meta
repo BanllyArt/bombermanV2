@@ -1,0 +1,299 @@
+fileFormatVersion: 2
+guid: 1ec03c2a1c1393e419c97406539777ee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4566738791550421929
+    second: ladrillo_0
+  - first:
+      213: 7319241365425460196
+    second: ladrillo_1
+  - first:
+      213: -1648062927962347341
+    second: ladrillo_2
+  - first:
+      213: 101371680783323380
+    second: ladrillo_3
+  - first:
+      213: 1842888554880467041
+    second: ladrillo_4
+  - first:
+      213: -6169008281072173574
+    second: ladrillo_5
+  - first:
+      213: 6074264532716893603
+    second: ladrillo_6
+  - first:
+      213: 1573509538601708207
+    second: ladrillo_7
+  - first:
+      213: -8468405340223800909
+    second: ladrillo_8
+  - first:
+      213: 1893949835170330450
+    second: ladrillo_9
+  - first:
+      213: -3383060802283824192
+    second: ladrillo_10
+  - first:
+      213: 8882433011830715656
+    second: ladrillo_11
+  - first:
+      213: -7980441258837259914
+    second: ladrillo_12
+  - first:
+      213: 8441920696398076053
+    second: ladrillo_13
+  - first:
+      213: 5952939439190548711
+    second: ladrillo_14
+  - first:
+      213: 3177023857364627567
+    second: ladrillo_15
+  - first:
+      213: -735020765013697260
+    second: ladrillo_16
+  - first:
+      213: -5405028140812486807
+    second: ladrillo_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ladrillo_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 216
+        width: 327
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab0c5c3cb0506f30800000000000000
+      internalID: 4566738791550421929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ladrillo_1
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 185
+        width: 422
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3978b2e3b239560800000000000000
+      internalID: 7319241365425460196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ladrillo_3
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 219
+        width: 299
+        height: 326
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0df5fa105286100800000000000000
+      internalID: 101371680783323380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ladrillo_4
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 219
+        width: 315
+        height: 326
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160884a6061439910800000000000000
+      internalID: 1842888554880467041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ladrillo_5
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 220
+        width: 342
+        height: 325
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afdff3637a7436aa0800000000000000
+      internalID: -6169008281072173574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 513e6ffd90300d846aadf355b776df57
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ladrillo_0: 4566738791550421929
+      ladrillo_1: 7319241365425460196
+      ladrillo_10: -3383060802283824192
+      ladrillo_11: 8882433011830715656
+      ladrillo_12: -7980441258837259914
+      ladrillo_13: 8441920696398076053
+      ladrillo_14: 5952939439190548711
+      ladrillo_15: 3177023857364627567
+      ladrillo_16: -735020765013697260
+      ladrillo_17: -5405028140812486807
+      ladrillo_2: -1648062927962347341
+      ladrillo_3: 101371680783323380
+      ladrillo_4: 1842888554880467041
+      ladrillo_5: -6169008281072173574
+      ladrillo_6: 6074264532716893603
+      ladrillo_7: 1573509538601708207
+      ladrillo_8: -8468405340223800909
+      ladrillo_9: 1893949835170330450
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
